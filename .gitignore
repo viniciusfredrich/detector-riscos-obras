@@ -4,3 +4,5 @@ __pycache__/
 models/*.onnx
 models/*.part
 .vscode/
+.local/
+pdf_tools_temp/
